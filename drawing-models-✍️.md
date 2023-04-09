@@ -1,5 +1,3 @@
-## drawing models ✍️
-
 My promoter models are continuous-time Markov chains. In the study, each state can either be active or inactive. As things tend to get complicated quickly, it's always a good idea to keep diagrams simple and easy to digest. For projects in the past, I've incoporated many of [sukinapan](https://lospec.com/sukinapan)'s color palettes. For this occasion, their [marumaru gum](https://lospec.com/palette-list/marumaru-gum) palette fits the bill.
 
 <p align="center">
